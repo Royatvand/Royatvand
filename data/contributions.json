@@ -1,47 +1,12 @@
 {
   "username": "Royatvand",
-  "generated_at": "2026-12-05T15:34:08+00:00",
+  "generated_at": "2026-12-06T15:36:53+00:00",
   "range": {
-    "from": "2025-11-30",
-    "to": "2026-12-05"
+    "from": "2025-12-07",
+    "to": "2026-12-06"
   },
-  "total": 8056,
+  "total": 8059,
   "days": [
-    {
-      "date": "2025-11-30",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-01",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-02",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-03",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-04",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-05",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-06",
-      "count": 0,
-      "level": 0
-    },
     {
       "date": "2025-12-07",
       "count": 0,
@@ -1859,21 +1824,25 @@
     },
     {
       "date": "2026-12-05",
-      "count": 4,
+      "count": 5,
+      "level": 1
+    },
+    {
+      "date": "2026-12-06",
+      "count": 2,
       "level": 1
     }
   ],
   "stats": {
-    "current_streak": 112,
-    "longest_streak": 112,
+    "current_streak": 113,
+    "longest_streak": 113,
     "best_day": {
       "date": "2026-08-12",
       "count": 6068
     },
-    "active_days": 117,
-    "daily_average": 21.71,
+    "active_days": 118,
+    "daily_average": 22.08,
     "monthly": {
-      "2025-11": 0,
       "2025-12": 0,
       "2026-01": 0,
       "2026-02": 0,
@@ -1886,7 +1855,7 @@
       "2026-09": 681,
       "2026-10": 218,
       "2026-11": 431,
-      "2026-12": 151
+      "2026-12": 154
     }
   }
 }
