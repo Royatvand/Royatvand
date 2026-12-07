@@ -1,11 +1,11 @@
 {
   "username": "Royatvand",
-  "generated_at": "2026-12-06T15:36:53+00:00",
+  "generated_at": "2026-12-07T19:11:28+00:00",
   "range": {
     "from": "2025-12-07",
-    "to": "2026-12-06"
+    "to": "2026-12-07"
   },
-  "total": 8059,
+  "total": 8062,
   "days": [
     {
       "date": "2025-12-07",
@@ -1829,19 +1829,24 @@
     },
     {
       "date": "2026-12-06",
+      "count": 3,
+      "level": 1
+    },
+    {
+      "date": "2026-12-07",
       "count": 2,
       "level": 1
     }
   ],
   "stats": {
-    "current_streak": 113,
-    "longest_streak": 113,
+    "current_streak": 114,
+    "longest_streak": 114,
     "best_day": {
       "date": "2026-08-12",
       "count": 6068
     },
-    "active_days": 118,
-    "daily_average": 22.08,
+    "active_days": 119,
+    "daily_average": 22.03,
     "monthly": {
       "2025-12": 0,
       "2026-01": 0,
@@ -1855,7 +1860,7 @@
       "2026-09": 681,
       "2026-10": 218,
       "2026-11": 431,
-      "2026-12": 154
+      "2026-12": 157
     }
   }
 }
